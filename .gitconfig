@@ -1,0 +1,39 @@
+[user]
+    name = Your Name
+    email = your.email@example.com
+
+[core]
+    editor = vim
+    autocrlf = input
+    excludesfile = ~/.gitignore_global
+
+[alias]
+    co = checkout
+    br = branch
+    ci = commit
+    st = status
+    unstage = reset HEAD --
+    last = log -1 HEAD
+    visual = log --graph --oneline --all --decorate
+    amend = commit --amend --no-edit
+    undo = reset --soft HEAD^
+
+[color]
+    ui = auto
+    branch = auto
+    diff = auto
+    status = auto
+
+[push]
+    default = simple
+    followTags = true
+
+[pull]
+    rebase = false
+
+[diff]
+    tool = vimdiff
+
+[merge]
+    tool = vimdiff
+    conflictstyle = diff3
