@@ -4,6 +4,8 @@ Personal development environment configuration.
 
 ## Installation
 
+**Note**: Backup your existing dotfiles before running setup.
+
 ```bash
 git clone https://github.com/sagarmajumder-commits/dotfiles.git ~/dotfiles
 cd ~/dotfiles
